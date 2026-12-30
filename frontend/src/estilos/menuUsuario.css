@@ -1,0 +1,36 @@
+/* Menú del icono de usuario, en el encabezado de todas las páginas. */
+.icons .menu-usuario { position: relative; }
+.icons .menu-usuario button {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #5B3725;
+    font: inherit;
+    cursor: pointer;
+}
+.icons .menu-usuario .desplegable {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 10;
+    width: 170px;
+    padding: 6px;
+    border: 1px solid #d9c3b4;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(91, 55, 37, 0.25);
+}
+.icons .menu-usuario .desplegable > * {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    text-align: left;
+    text-decoration: none;
+}
+.icons .menu-usuario .desplegable > :hover { background: #f0e0d4; }
+.icons .menu-usuario :focus-visible { outline: 3px solid #d8a200; outline-offset: 2px; }

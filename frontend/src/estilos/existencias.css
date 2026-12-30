@@ -1,0 +1,13 @@
+/* Unidades disponibles en las tarjetas de la página de inicio. */
+.existencias {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: #f5f5f5;
+}
+
+/* La tarjeta del carrusel tiene altura fija: ocupa el espacio que ya había. */
+.swiper-txt .existencias {
+    margin: -18px 0 2px;
+    line-height: 16px;
+    text-align: left;
+}

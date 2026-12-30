@@ -1,0 +1,447 @@
+/* Panel del dueño. Se aplica encima de Bootstrap, con los colores del sitio. */
+.panel-dueno {
+    --cafe: #5B3725;
+    --rojo: #AE3E26;
+    --linea: #e7e0db;
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    min-height: 100vh;
+    color: #191919;
+    background: #fff;
+}
+
+.panel-dueno .barra {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 20px 12px;
+    background: #f0e0d4;
+}
+
+.panel-dueno .marca img {
+    width: 100%;
+}
+
+.panel-dueno .paneles {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.panel-dueno .paneles a {
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--cafe);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.panel-dueno .paneles a:hover {
+    background: #e6d0c0;
+}
+
+.panel-dueno .paneles a.active {
+    background: var(--cafe);
+    color: #fff;
+}
+
+.panel-dueno .paneles i {
+    margin-right: 8px;
+}
+
+.panel-dueno .cuenta {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 12px;
+    overflow-wrap: anywhere;
+}
+
+.panel-dueno main {
+    padding: 28px 32px 48px;
+}
+
+.panel-dueno h1 {
+    margin-bottom: 24px;
+    font-size: 28px;
+    color: var(--cafe);
+}
+
+.panel-dueno h2 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.panel-dueno section {
+    margin-top: 36px;
+}
+
+.panel-dueno .nota {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.panel-dueno .numero {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.panel-dueno .btn-principal {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--rojo);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #8f311d;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #8f311d;
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: var(--rojo);
+    white-space: nowrap;
+}
+
+/* Ventas */
+.panel-dueno .cifras {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 12px;
+    border-block: 1px solid var(--linea);
+}
+
+.panel-dueno .cifras > div {
+    padding: 16px 20px;
+}
+
+.panel-dueno .cifras > div:first-child {
+    padding-left: 0;
+}
+
+.panel-dueno .cifras > div + div {
+    border-left: 1px solid var(--linea);
+}
+
+.panel-dueno .cifras h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.panel-dueno .valor {
+    margin: 0;
+    font-size: clamp(20px, 3vw, 34px);
+    font-weight: 600;
+}
+
+.panel-dueno .grafica {
+    padding: 12px 0 28px 64px;
+    border-radius: 4px;
+}
+
+.panel-dueno .trazado {
+    position: relative;
+    height: 220px;
+}
+
+.panel-dueno .marca-eje {
+    position: absolute;
+    inset-inline: 0;
+    border-top: 1px solid #e7e7e7;
+}
+
+.panel-dueno .marca-eje span {
+    position: absolute;
+    right: 100%;
+    margin-right: 8px;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #666;
+    white-space: nowrap;
+}
+
+.panel-dueno .columnas {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    border-bottom: 1px solid #c2c2c2;
+}
+
+.panel-dueno .columna {
+    position: relative;
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0 1px;
+}
+
+.panel-dueno .columna.activa {
+    background: #f6ede7;
+}
+
+.panel-dueno .relleno {
+    width: 100%;
+    max-width: 24px;
+    border-radius: 4px 4px 0 0;
+    background: var(--rojo);
+}
+
+.panel-dueno .fecha {
+    position: absolute;
+    top: calc(100% + 6px);
+    font-size: 12px;
+    color: #666;
+    white-space: nowrap;
+}
+
+/* La fecha de hoy no se sale por la derecha. */
+.panel-dueno .columna:last-child .fecha {
+    right: 0;
+}
+
+.panel-dueno .detalle {
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    margin-inline: 6px;
+    padding: 8px 12px;
+    border: 1px solid var(--linea);
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    font-size: 13px;
+    color: #666;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.panel-dueno .detalle strong {
+    font-size: 16px;
+    color: #191919;
+}
+
+.panel-dueno details {
+    margin-top: 12px;
+}
+
+.panel-dueno summary {
+    font-size: 14px;
+    color: var(--cafe);
+}
+
+.panel-dueno details table {
+    max-width: 480px;
+}
+
+.panel-dueno .encabezado-seccion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.panel-dueno .encabezado-seccion h2 {
+    margin: 0;
+}
+
+.panel-dueno .encabezado-seccion select {
+    width: auto;
+}
+
+.panel-dueno .mas-vendidos th:nth-child(2) {
+    width: 45%;
+}
+
+.panel-dueno .barra-unidades {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-right: 48px;
+}
+
+.panel-dueno .barra-unidades div {
+    flex-shrink: 0;
+    height: 14px;
+    border-radius: 0 4px 4px 0;
+    background: var(--rojo);
+}
+
+/* Personal */
+.panel-dueno .personal {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 48px;
+}
+
+.panel-dueno .personal section {
+    margin: 0;
+}
+
+.panel-dueno .personal label {
+    margin: 12px 0 4px;
+    font-weight: 500;
+}
+
+.panel-dueno .personal form {
+    margin-bottom: 16px;
+}
+
+.panel-dueno .personal form .btn {
+    margin-top: 16px;
+}
+
+/* Inventario */
+.panel-dueno .filtros {
+    display: grid;
+    grid-template-columns: minmax(160px, 1fr) auto auto auto;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.panel-dueno .hoja {
+    max-height: calc(100vh - 170px);
+    overflow: auto;
+    border: 1px solid #c2c2c2;
+}
+
+.panel-dueno .hoja table {
+    width: 100%;
+    /* "collapse" perdería los bordes de las celdas fijas al desplazarse. */
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+}
+
+.panel-dueno .hoja :is(th, td) {
+    padding: 5px 10px;
+    border: solid #dcdcdc;
+    border-width: 0 1px 1px 0;
+    background: #fff;
+    white-space: nowrap;
+}
+
+.panel-dueno .hoja .letras th,
+.panel-dueno .hoja .fila {
+    padding: 0 8px;
+    background: #f1f1f1;
+    color: #666;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.panel-dueno .hoja .fila {
+    position: sticky;
+    left: 0;
+    width: 44px;
+}
+
+.panel-dueno .hoja thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.panel-dueno .hoja .letras th {
+    height: 22px;
+}
+
+.panel-dueno .hoja thead th[scope] {
+    padding: 0;
+    background: #f0e0d4;
+}
+
+.panel-dueno .hoja thead button {
+    width: 100%;
+    padding: 6px 10px;
+    border: 0;
+    background: none;
+    color: var(--cafe);
+    font-weight: 600;
+    text-align: left;
+}
+
+.panel-dueno .hoja thead button.numero {
+    text-align: right;
+}
+
+.panel-dueno .hoja tbody tr:hover td {
+    background: #fbf5f1;
+}
+
+.panel-dueno .hoja tfoot {
+    position: sticky;
+    bottom: 0;
+}
+
+.panel-dueno .hoja tfoot td {
+    border-top: 1px solid #c2c2c2;
+    background: #f7f0eb;
+    font-weight: 600;
+}
+
+.panel-dueno .punto {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+}
+
+@media (max-width: 991px) {
+    .panel-dueno .personal {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .panel-dueno .filtros {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .panel-dueno {
+        display: block;
+    }
+
+    .panel-dueno .barra {
+        position: static;
+        height: auto;
+        gap: 12px;
+    }
+
+    .panel-dueno .marca img {
+        width: 180px;
+    }
+
+    .panel-dueno .paneles {
+        flex-flow: row wrap;
+    }
+
+    .panel-dueno .cuenta {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0;
+    }
+
+    .panel-dueno main {
+        padding: 20px 16px 40px;
+    }
+
+    .panel-dueno .cifras > div {
+        padding: 12px 8px;
+    }
+
+    .panel-dueno .grafica {
+        padding-left: 52px;
+    }
+
+    .panel-dueno .barra-unidades {
+        min-width: 140px;
+    }
+}

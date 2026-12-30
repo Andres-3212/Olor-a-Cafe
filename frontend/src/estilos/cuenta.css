@@ -1,0 +1,51 @@
+/* Panel "Mi cuenta". */
+.mi-cuenta { max-width: 960px; margin: 0 auto; padding: 130px 16px 40px; }
+.mi-cuenta h1 { margin: 0 0 20px; color: #5B3725; font-size: 32px; text-align: left; }
+.mi-cuenta h2 { margin: 0 0 16px; color: #5B3725; font-size: 20px; text-align: left; }
+.mi-cuenta .formularios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+.mi-cuenta form {
+    padding: 24px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(91, 55, 37, 0.15);
+}
+.mi-cuenta label { display: block; margin-bottom: 16px; font-size: 15px; font-weight: bold; }
+.mi-cuenta input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 4px;
+    padding: 11px 12px;
+    border: 1px solid #a58a7a;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 16px;
+    font-weight: normal;
+}
+.mi-cuenta small { display: block; margin-top: 4px; color: #6b5548; font-size: 13px; font-weight: normal; }
+.mi-cuenta form p { margin: 0 0 16px; font-weight: bold; }
+.mi-cuenta .exito { color: #17702d; }
+.mi-cuenta .error { color: #a3130d; }
+.mi-cuenta form button {
+    width: 100%;
+    padding: 13px;
+    border: 0;
+    border-radius: 8px;
+    background: #7a0c08;
+    color: #fff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.mi-cuenta form button:hover { background: #5a0906; }
+.mi-cuenta form button:disabled { opacity: 0.6; cursor: default; }
+.mi-cuenta :is(input, button):focus-visible { outline: 3px solid #d8a200; outline-offset: 2px; }
+
+@media (max-width: 700px) {
+    .mi-cuenta .formularios { grid-template-columns: minmax(0, 1fr); }
+}

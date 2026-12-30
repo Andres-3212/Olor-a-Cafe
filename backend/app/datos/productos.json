@@ -1,0 +1,1876 @@
+[
+ {
+  "nombre": "Avena Cubana",
+  "presentacion": "12oz",
+  "descripcion": "Bebida fría de avena estilo cubano",
+  "precio": 5500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://refribreak.com/wp-content/uploads/2024/09/931a0334cae2a4d463e799ab9a57c785-removebg-preview.png",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Avena Cubana",
+  "presentacion": "16z-",
+  "descripcion": "Bebida fría de avena estilo cubano, tamaño grande",
+  "precio": 6500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlmOsw1jchodJ9FqixDqy0bxnmjZpYdNeQZA&s",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Granizado",
+  "presentacion": "12z",
+  "descripcion": "Bebida fría granizada",
+  "precio": 6000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkXNkPUeU_BD2RHF6u7Bpc3Mmo8bcfTj82gg&s",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Granizado",
+  "presentacion": "16oz",
+  "descripcion": "Bebida fría granizada, tamaño grande",
+  "precio": 7000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://t1.uc.ltmcdn.com/es/posts/9/1/8/como_preparar_granizados_de_fruta_19819_600.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Jugo Agua",
+  "presentacion": "12z",
+  "descripcion": "Jugo preparado con agua",
+  "precio": 4500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://osolemio.com.co/187-thickbox_default/jugo-natural-en-leche.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Jugo Agua",
+  "presentacion": "16z",
+  "descripcion": "Jugo preparado con agua, tamaño grande",
+  "precio": 5000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://irp.cdn-website.com/586fb047/dms3rep/multi/jugos+naturales.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Jugo Leche",
+  "presentacion": "12z",
+  "descripcion": "Jugo preparado con leche",
+  "precio": 5000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WYlRUhKZFJH8BZB7cSpRJgyiippdFWcVYw&s",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Jugo Leche",
+  "presentacion": "16z",
+  "descripcion": "Jugo preparado con leche, tamaño grande",
+  "precio": 6000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://k-listo.com/wp-content/uploads/2020/04/JUGOS_NATURALES.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    7
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada Cerezada",
+  "presentacion": "12z",
+  "descripcion": "Limonada con sabor a cereza",
+  "precio": 6500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://marketalimentos.unisabana.edu.co/images/thumbs/0000539_limonada-cerezada_600.jpeg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    8
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada Coco",
+  "presentacion": "12z",
+  "descripcion": "Limonada con sabor a coco",
+  "precio": 6500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTNj8meCql0AutKYPVDV2lRx95VGxDeLO3oA&s",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    9
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada herbabuena",
+  "presentacion": "12z",
+  "descripcion": "Limonada con yerbabuena",
+  "precio": 6000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2-tT2moe_RbYT4RBqnN5bnO1V95Ay95lyA&s",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    10
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada Natural",
+  "presentacion": "12z",
+  "descripcion": "Limonada natural",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://amenarestaurante.com/wp-content/uploads/2024/03/Limonadaa.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    11
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada Natural",
+  "presentacion": "16z",
+  "descripcion": "Limonada natural, tamaño grande",
+  "precio": 4000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://www.sieteraices.com/wp-content/uploads/2023/06/limonada-natural.jpeg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    12
+   ]
+  ]
+ },
+ {
+  "nombre": "Milo Frio",
+  "presentacion": "12z",
+  "descripcion": "Bebida fría de Milo",
+  "precio": 5500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://us-mia-1.linodeobjects.com/crepes-main/product/943d6e928eb84ad78b9cf574c245b946/dsc_0624-milo-frio-sku-50530-copia-2.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    13
+   ],
+   [
+    "bebidas-frias-1",
+    14
+   ]
+  ]
+ },
+ {
+  "nombre": "Milo Frio",
+  "presentacion": "16z",
+  "descripcion": "Bebida fría de Milo, tamaño grande",
+  "precio": 6600,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://tofuu.getjusto.com/orioneat-prod/N73fJfj4KEYCeqgym-MILO.png",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    15
+   ]
+  ]
+ },
+ {
+  "nombre": "Te Frio",
+  "presentacion": "12z",
+  "descripcion": "Té frío",
+  "precio": 2500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://comedera.com/wp-content/uploads/sites/9/2022/04/te-frio.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    16
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada De herbabuena",
+  "presentacion": "160z",
+  "descripcion": "Limonada con yerbabuena, tamaño grande",
+  "precio": 7500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "/imagenes/productos/limonada-de-herbabuena.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    17
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada De Cerezada",
+  "presentacion": "160z",
+  "descripcion": "Limonada con sabor a cereza, tamaño grande",
+  "precio": 7500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://www.comidasaludablecali.co/images/platos/78/bebida-fria-limonada-cerezada-224205.1666063210.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    18
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada De Coco",
+  "presentacion": "160z",
+  "descripcion": "Limonada con sabor a coco, tamaño grande",
+  "precio": 7500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV_J-JsNllwOKa7kLg2LN4zllPdPI64Zf1-g&s",
+  "posiciones": [
+   [
+    "bebidas-frias-1",
+    19
+   ]
+  ]
+ },
+ {
+  "nombre": "Te Frio",
+  "presentacion": "16oz",
+  "descripcion": "Té frío, tamaño grande",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTPehTw3JRU7Zqf8oLLLdiW8-XKHVcgMIRbQ&s",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Helado",
+  "presentacion": "Un sabor o combinado",
+  "descripcion": "Helado variado",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://www.mcdonalds.com.py/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaEVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--d0632c17d55a1e9f3d4a8cd7773e003128023c0c/Cono%20Combinado%20_Imagenes%20POSTRES%201000x1000%20px.png",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Cristal",
+  "presentacion": "",
+  "descripcion": "Agua embotellada Cristal",
+  "precio": 2200,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://coopasan.com.co/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUxMzY4NCwicHVyIjoiYmxvYl9pZCJ9fQ==--ee6f0a9e4ce292b68c8dc4b9e2812d3dbd547be6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbODAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--cef66509c9cdc75663c0eefd9421db1d2ea4fead/ME00047.png?locale=es",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Mini",
+  "presentacion": "",
+  "descripcion": "Agua embotellada tamaño mini",
+  "precio": 1500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://laveganisteria.com.co/wp-content/uploads/2023/05/AGUA-CRISTAL_F.webp",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Litro",
+  "presentacion": "",
+  "descripcion": "Agua embotellada de un litro",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5TQbeGKF0Ht-1sjxfoAJleg1mw4xzKwrzGg&s",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Manantia",
+  "presentacion": "",
+  "descripcion": "Agua embotellada Manantial",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://olimpica.vtexassets.com/arquivos/ids/1296621/7702609005372_2.jpg?v=638422390083370000",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Mini Saborizada",
+  "presentacion": "",
+  "descripcion": "Agua saborizada tamaño mini",
+  "precio": 2000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://carulla.vtexassets.com/arquivos/ids/17108898/AGUA-BRISA-280-ml-3133597_a.jpg?v=638599421610400000",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Cristal Gas",
+  "presentacion": "",
+  "descripcion": "Agua con gas Cristal",
+  "precio": 2500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://copservir.vtexassets.com/arquivos/ids/1164797/AGUA-CRISTAL-CON-GAS_F.png?v=638414669001800000",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    7
+   ]
+  ]
+ },
+ {
+  "nombre": "Agua Manantial Gas",
+  "presentacion": "",
+  "descripcion": "Agua con gas Manantial",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://exitocol.vtexassets.com/arquivos/ids/25457076/Agua-Manantial-Con-Gas-600-ml-364484_b.jpg?v=638666158510830000",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    8
+   ]
+  ]
+ },
+ {
+  "nombre": "Aloe Vera Grande",
+  "presentacion": "",
+  "descripcion": "Bebida de Aloe Vera tamaño grande",
+  "precio": 4000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://rapimerque.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzU3NDcsInB1ciI6ImJsb2JfaWQifX0=--813f6765f457d063ee2d4a83293a84ea8b031100/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbODAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--cef66509c9cdc75663c0eefd9421db1d2ea4fead/Disen%CC%83o%20sin%20ti%CC%81tulo%20(13).png?locale=es",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    9
+   ]
+  ]
+ },
+ {
+  "nombre": "Avena",
+  "presentacion": "",
+  "descripcion": "Avena Postobón",
+  "precio": 2800,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://licoresmedellin.com/cdn/shop/files/AVENA_ALPINA_250G.jpg?v=1715785060&width=480",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    10
+   ]
+  ]
+ },
+ {
+  "nombre": "Postobón",
+  "presentacion": "",
+  "descripcion": "Postobón",
+  "precio": 2800,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://i0.wp.com/8020reposteria.com/wp-content/uploads/POSTOBON-PET.png?fit=1080%2C1350&ssl=1",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    11
+   ]
+  ]
+ },
+ {
+  "nombre": "Coca-Cola",
+  "presentacion": "500 ml",
+  "descripcion": "Coca-Cola 500 ml",
+  "precio": 3800,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://p.turbosquid.com/ts-thumb/TW/2g571G/9E/cola_bottle_cam1/jpg/1634345772/600x600/fit_q87/10d818315b1971917073c758776ed71cb6720e76/cola_bottle_cam1.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    12
+   ]
+  ]
+ },
+ {
+  "nombre": "Coca-Cola Mini",
+  "presentacion": "",
+  "descripcion": "Coca-Cola tamaño mini",
+  "precio": 2900,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://domicilios24siete.com/wp-content/uploads/2018/06/Coca-Cola-250-Mini-Pet-300x300.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    13
+   ]
+  ]
+ },
+ {
+  "nombre": "Postobón Mini",
+  "presentacion": "",
+  "descripcion": "Postobón tamaño mini",
+  "precio": 2300,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://multidulces.com.co/wp-content/uploads/2024/01/postobon-250.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    14
+   ]
+  ]
+ },
+ {
+  "nombre": "H2o Grande",
+  "presentacion": "",
+  "descripcion": "H2o tamaño grande",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://maxitenjo.com.co/cdn/shop/products/agua_h2o_600ml_800x.jpg?v=1602700588",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    15
+   ]
+  ]
+ },
+ {
+  "nombre": "H2o Mini",
+  "presentacion": "12z",
+  "descripcion": "H2o tamaño mini",
+  "precio": 2500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://storage.googleapis.com/mysinventarios-imagenes/mys_20231729011721_10030.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    16
+   ]
+  ]
+ },
+ {
+  "nombre": "California Nectar",
+  "presentacion": "",
+  "descripcion": "Néctar en botella",
+  "precio": 4000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://megatiendas.vtexassets.com/arquivos/ids/171018/7702617487375.jpg?v=638607102921030000",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    17
+   ]
+  ]
+ },
+ {
+  "nombre": "Hit Caja",
+  "presentacion": "",
+  "descripcion": "Hit en caja",
+  "precio": 7500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://bodegalaesperanza.com/images/bodegalaesperanza/products/60386b6b35711.jpeg",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    18
+   ]
+  ]
+ },
+ {
+  "nombre": "Hit",
+  "presentacion": "500 Ml",
+  "descripcion": "Hit 500 ml",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoB6MbZ7LRNs_D74r_4XN76p-w37VaF4Fspw&s",
+  "posiciones": [
+   [
+    "bebidas-frias-2",
+    19
+   ]
+  ]
+ },
+ {
+  "nombre": "Kumis Colanta",
+  "presentacion": "",
+  "descripcion": "Kumis Colanta",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://colanta.com/sabe-mas/wp-content/uploads/Kumis-200-g.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Kumis Tarrito",
+  "presentacion": "250 Ml",
+  "descripcion": "Kumis en tarrito de 250 ml",
+  "precio": 4000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://web.superboom.net/web/image/product.template/29591/image_1024?unique=18dc5f6",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Mr.Te Grande",
+  "presentacion": "",
+  "descripcion": "Mr. Te tamaño grande",
+  "precio": 3700,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://copservir.vtexassets.com/arquivos/ids/1166299/TE-MR-TEA-DURAZNO_F.png?v=638416264692770000",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Pony",
+  "presentacion": "250 Ml",
+  "descripcion": "Pony 250 ml",
+  "precio": 2700,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://rapimerque.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzU3NjQsInB1ciI6ImJsb2JfaWQifX0=--2ab5465792fb636153ed2ddd6224e02970894614/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbODAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--cef66509c9cdc75663c0eefd9421db1d2ea4fead/Disen%CC%83o%20sin%20ti%CC%81tulo%20(25).png?locale=es",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Pony",
+  "presentacion": "330 Ml",
+  "descripcion": "Pony 330 ml",
+  "precio": 3900,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU_BUjlNvqQjdnZE2LVK0HyFWU0Fkv03oDYQ&s",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Speed",
+  "presentacion": "",
+  "descripcion": "Bebida energética Speed",
+  "precio": 2500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnQ6XgJblIG_Zz2cI-NTRm3rvmmTq_peRIMA&s",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Tampico",
+  "presentacion": "Bolsas",
+  "descripcion": "Tampico en bolsa",
+  "precio": 1500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://alival.com.co/express/wp-content/uploads/2020/05/TAMPICO-250ML-1.jpg",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Te Hatsu",
+  "presentacion": "400ML",
+  "descripcion": "Te Hatsu 400 ml",
+  "precio": 5000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://http2.mlstatic.com/D_NQ_NP_829702-MCO70610908758_072023-O.webp",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    7
+   ]
+  ]
+ },
+ {
+  "nombre": "Te Hatsu Caja",
+  "presentacion": "",
+  "descripcion": "Te Hatsu en caja",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://refribreak.com/wp-content/uploads/2024/08/ac2906d260c9bc389fc043cc52d40e90a4906d79_Softdrinks_386418_01-removebg-preview-300x300.png",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    8
+   ]
+  ]
+ },
+ {
+  "nombre": "Vive Cien",
+  "presentacion": "338 Ml",
+  "descripcion": "Vive Cien 338 ml",
+  "precio": 3700,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://cdn1.totalcommerce.cloud/mercacentro/product-zoom/es/bebida-energizante-vive-100-380-ml-2.webp",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    9
+   ]
+  ]
+ },
+ {
+  "nombre": "Yogur Colanta",
+  "presentacion": "200 Ml",
+  "descripcion": "Yogur Colanta 200 ml",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://colanta.vtexassets.com/arquivos/ids/158254/4535-1.png?v=638453564923030000",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    10
+   ]
+  ]
+ },
+ {
+  "nombre": "Yogurt Cereal Propio",
+  "presentacion": "",
+  "descripcion": "Yogurt con cereal propio",
+  "precio": 3900,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVs1haI_Nigqs0fPZMD2oeZbKO4jdiOu0vgw&s",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    11
+   ]
+  ]
+ },
+ {
+  "nombre": "Postobón",
+  "presentacion": "400 Ml-",
+  "descripcion": "Postobón 400 ml",
+  "precio": 3000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyQwt7VR-u6X6SAp8j8nLw_rqShc9PAsQ_uA&s",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    12
+   ]
+  ]
+ },
+ {
+  "nombre": "Gatorade",
+  "presentacion": "",
+  "descripcion": "Bebida isotónica Gatorade",
+  "precio": 5000,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://www.bolsasyempaquescolombia.com/cdn/shop/files/DISTRIPLAZA.COM-58.jpg?v=1718909924&width=1080",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    13
+   ]
+  ]
+ },
+ {
+  "nombre": "Power Ade",
+  "presentacion": "",
+  "descripcion": "Bebida isotónica Power Ade",
+  "precio": 4500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://agenbol.com/wp-content/uploads/2024/04/POWERADE-MORA-AZUL-473ML.webp",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    14
+   ]
+  ]
+ },
+ {
+  "nombre": "Amper",
+  "presentacion": "473 Ml",
+  "descripcion": "Bebida energética Amper 473 ml",
+  "precio": 4500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://megatiendas.vtexassets.com/arquivos/ids/170416-800-450?v=638574366750700000&width=800&height=450&aspect=true",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    15
+   ]
+  ]
+ },
+ {
+  "nombre": "Monster",
+  "presentacion": "",
+  "descripcion": "Bebida energética Monster",
+  "precio": 9500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb3BYQoi_j8q68NN9GALHtCxggpJFUP2HNDQ&s",
+  "posiciones": [
+   [
+    "bebidas-frias-3",
+    16
+   ]
+  ]
+ },
+ {
+  "nombre": "Superricas",
+  "presentacion": "",
+  "descripcion": "Paquete de snacks Superricas",
+  "precio": 3500,
+  "categoria": "PAQUETES",
+  "imagen": "https://supertiendascomunal.com/6485-large_default/papas-super-ricas-natural-205-g.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Trululu Peque",
+  "presentacion": "",
+  "descripcion": "Paquete pequeño de dulces Trululu",
+  "precio": 3200,
+  "categoria": "PAQUETES",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9oivgt9sNQF26LeGOjCSEuqu4kUlEmd4HnQ&s",
+  "posiciones": [
+   [
+    "paquetes",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Trululu Grande",
+  "presentacion": "",
+  "descripcion": "Paquete grande de dulces Trululu",
+  "precio": 4000,
+  "categoria": "PAQUETES",
+  "imagen": "https://mundodulces17.com/wp-content/uploads/2019/12/TRULULU-GOMITAS-SURTIDAS-SUPER-X-6-UNIDADES.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Alfajor",
+  "presentacion": "",
+  "descripcion": "Alfajor",
+  "precio": 4800,
+  "categoria": "PAQUETES",
+  "imagen": "https://tiendaelectronica.delcerrosas.com/wp-content/uploads/2017/03/WhatsApp-Image-2022-06-01-at-2.45.05-PM-1.jpeg",
+  "posiciones": [
+   [
+    "paquetes",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Oreo Grande",
+  "presentacion": "",
+  "descripcion": "Galleta Oreo tamaño grande",
+  "precio": 2400,
+  "categoria": "PAQUETES",
+  "imagen": "https://farmaenlace.vtexassets.com/arquivos/ids/166270-800-450?v=638083721458000000&width=800&height=450&aspect=true",
+  "posiciones": [
+   [
+    "paquetes",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Masmelos",
+  "presentacion": "",
+  "descripcion": "Paquete de masmelos",
+  "precio": 1500,
+  "categoria": "PAQUETES",
+  "imagen": "https://cdnx.jumpseller.com/dumbo-salsa/image/37093269/Millows_Fogata.jpg?1688251177",
+  "posiciones": [
+   [
+    "paquetes",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Chocorramo",
+  "presentacion": "",
+  "descripcion": "Chocorramo",
+  "precio": 3000,
+  "categoria": "PAQUETES",
+  "imagen": "https://www.mercaboy.com/5728-large_default/ponque-chocorramo-paquete-5-und-325gr.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Choquis",
+  "presentacion": "",
+  "descripcion": "Choquis",
+  "precio": 1900,
+  "categoria": "PAQUETES",
+  "imagen": "https://vaquitaexpress.com.co/media/catalog/product/cache/e89ece728e3939ca368b457071d3c0be/7/7/7702189056894_32.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    7
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Club Social",
+  "presentacion": "",
+  "descripcion": "Galleta Club Social",
+  "precio": 1500,
+  "categoria": "PAQUETES",
+  "imagen": "https://elviejoparisvirtual.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTQzMDg4LCJwdXIiOiJibG9iX2lkIn19--0fb044edf7950a7246634eb33122afece532118d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZml0IjpbODAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--1420d7fd3d20057726f0ef3c0043db24ca0403be/galleta-club-social-ec29c027-e14e-47d2-96c3-9fdbc19564e5.jpg?locale=es",
+  "posiciones": [
+   [
+    "paquetes",
+    8
+   ]
+  ]
+ },
+ {
+  "nombre": "Cocosette",
+  "presentacion": "",
+  "descripcion": "Cocosette",
+  "precio": 2500,
+  "categoria": "PAQUETES",
+  "imagen": "https://pasteurio.vtexassets.com/arquivos/ids/198353/Hogar-Confiteria_Cocosette_Pasteur_418020_estuche_01.jpg?v=638495423222200000",
+  "posiciones": [
+   [
+    "paquetes",
+    9
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Danesa",
+  "presentacion": "",
+  "descripcion": "Galleta Danesa",
+  "precio": 3500,
+  "categoria": "PAQUETES",
+  "imagen": "https://megatiendas.vtexassets.com/arquivos/ids/167265/7709821870023.jpg?v=638446466604870000",
+  "posiciones": [
+   [
+    "paquetes",
+    10
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Festival",
+  "presentacion": "",
+  "descripcion": "Galleta Festival",
+  "precio": 1600,
+  "categoria": "PAQUETES",
+  "imagen": "https://unidrogas.vtexassets.com/arquivos/ids/380537/7702025182183.jpg?v=638417139504330000",
+  "posiciones": [
+   [
+    "paquetes",
+    11
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Glacita",
+  "presentacion": "",
+  "descripcion": "Galleta Glacita",
+  "precio": 1700,
+  "categoria": "PAQUETES",
+  "imagen": "https://www.finvian.com/vista/imagen/producto/fa_1661546582552_j9aqg7elo0ge740.PNG",
+  "posiciones": [
+   [
+    "paquetes",
+    12
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Milo Pequeña",
+  "presentacion": "",
+  "descripcion": "Galleta Milo tamaño pequeño",
+  "precio": 1800,
+  "categoria": "PAQUETES",
+  "imagen": "https://mistiendas.com.co/22235-large_default/galletas-milo-nestle-anillos-x325g.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    13
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Milo Grande",
+  "presentacion": "",
+  "descripcion": "Galleta Milo tamaño grande",
+  "precio": 2200,
+  "categoria": "PAQUETES",
+  "imagen": "https://chocolatesygalletasnestle.com.co/sites/default/files/2024-04/BODEGON_MILO_Home_.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    14
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Festival Grande",
+  "presentacion": "",
+  "descripcion": "Galleta Festival tamaño grande",
+  "precio": 2200,
+  "categoria": "PAQUETES",
+  "imagen": "https://mistiendas.com.co/23129-large_default/galletas-festival-chocolate-grande.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    15
+   ]
+  ]
+ },
+ {
+  "nombre": "Gansito",
+  "presentacion": "",
+  "descripcion": "Gansito",
+  "precio": 2500,
+  "categoria": "PAQUETES",
+  "imagen": "https://vaquitaexpress.com.co/media/catalog/product/cache/e89ece728e3939ca368b457071d3c0be/7/7/7702914115209_1.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    16
+   ]
+  ]
+ },
+ {
+  "nombre": "Mani Bary",
+  "presentacion": "",
+  "descripcion": "Maní Bary",
+  "precio": 2500,
+  "categoria": "PAQUETES",
+  "imagen": "https://elsuper.com.co/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTgyMDY3MCwicHVyIjoiYmxvYl9pZCJ9fQ==--96143abc0b9fc0e482a8a647788c072ca1311baf/7702439822668?locale=es",
+  "posiciones": [
+   [
+    "paquetes",
+    17
+   ]
+  ]
+ },
+ {
+  "nombre": "Manimoto Grande",
+  "presentacion": "",
+  "descripcion": "Manimoto tamaño grande",
+  "precio": 2200,
+  "categoria": "PAQUETES",
+  "imagen": "https://jotajotafoods.com/wp-content/uploads/2023/05/CHD00092.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    18
+   ]
+  ]
+ },
+ {
+  "nombre": "Mentas Chao",
+  "presentacion": "",
+  "descripcion": "Mentas Chao",
+  "precio": 200,
+  "categoria": "PAQUETES",
+  "imagen": "https://cdn1.totalcommerce.cloud/mercacentro/product-zoom/es/menta-chao-tubo-pastilla-cereza-x-20.4-g-1.webp",
+  "posiciones": [
+   [
+    "paquetes",
+    19
+   ]
+  ]
+ },
+ {
+  "nombre": "Choclitos",
+  "presentacion": "",
+  "descripcion": "Variedad de snacks (papas, cheetos, tris, chocolatinas)",
+  "precio": 3000,
+  "categoria": "PAQUETES",
+  "imagen": "https://bevgo.com.co/wp-content/uploads/2021/07/2950.png",
+  "posiciones": [
+   [
+    "paquetes",
+    20
+   ]
+  ]
+ },
+ {
+  "nombre": "Tris",
+  "presentacion": "",
+  "descripcion": "Variedad de snacks (papas, cheetos, tris, chocolatinas)",
+  "precio": 3000,
+  "categoria": "PAQUETES",
+  "imagen": "https://mundodulces17.com/wp-content/uploads/2022/04/cheese-tris-x12-45g.jpg",
+  "posiciones": [
+   [
+    "paquetes",
+    21
+   ]
+  ]
+ },
+ {
+  "nombre": "Cheetos",
+  "presentacion": "",
+  "descripcion": "Variedad de snacks (papas, cheetos, tris, chocolatinas)",
+  "precio": 3000,
+  "categoria": "PAQUETES",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWH089Bef7HhZp6RluinjevW4h94zfWLErBg&s",
+  "posiciones": [
+   [
+    "paquetes",
+    22
+   ]
+  ]
+ },
+ {
+  "nombre": "Papas",
+  "presentacion": "",
+  "descripcion": "Variedad de snacks (papas, cheetos, tris, chocolatinas)",
+  "precio": 3000,
+  "categoria": "PAQUETES",
+  "imagen": "https://s3.pagegear.co/320/articulos/8028/15901_700x933.jpg?337042",
+  "posiciones": [
+   [
+    "paquetes",
+    23
+   ]
+  ]
+ },
+ {
+  "nombre": "Arepa Con Queso",
+  "presentacion": "",
+  "descripcion": "Arepa tradicional con queso",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://imag.bonviveur.com/arepas-colombianas-con-queso-partidas.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Arepa Queso Bocadillo/jamon",
+  "presentacion": "",
+  "descripcion": "Arepa con queso, bocadillo y jamón",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://i.ytimg.com/vi/wC2pS9tkVfg/maxresdefault.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Arepa De Huevo",
+  "presentacion": "",
+  "descripcion": "Arepa de huevo especial de la casa",
+  "precio": 5000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiQBTXQh4aqOtzcxIQJH9AP0IGOQvj6n98qw&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Empanadas Criolla",
+  "presentacion": "",
+  "descripcion": "Empanadas estilo criollo",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://wealleattogether.com/wp-content/uploads/2024/05/featured-empanadas-criollas.jpeg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Empanadas carne/pollo",
+  "presentacion": "",
+  "descripcion": "Empanadas de carne o pollo",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.laylita.com/recetas/wp-content/uploads/Receta-de-empanadas-de-pollo-o-pavo.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Croissant Sencillo",
+  "presentacion": "",
+  "descripcion": "Croissant simple",
+  "precio": 4000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.santaelena.com.co/wp-content/uploads/2021/03/Croissant-Sencillo-1-1200x900.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Avena",
+  "presentacion": "",
+  "descripcion": "Galleta de avena",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.piloncilloyvainilla.com/wp-content/uploads/2023/10/galletas-de-avena-1.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Galleta Chip",
+  "presentacion": "",
+  "descripcion": "Galleta con chispas de chocolate",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "/imagenes/productos/galleta-chip.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    7
+   ],
+   [
+    "bebidas-calientes",
+    7
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel De Carne",
+  "presentacion": "",
+  "descripcion": "Pastel relleno de carne",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "/imagenes/productos/pastel-de-carne.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    8
+   ],
+   [
+    "bebidas-calientes",
+    8
+   ]
+  ]
+ },
+ {
+  "nombre": "pastel champipollo",
+  "presentacion": "",
+  "descripcion": "Pastel de champiñones y pollo",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.yammpizzas.com/wp-content/uploads/2024/05/Mesa-de-trabajo-6-min.png",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    9
+   ],
+   [
+    "bebidas-calientes",
+    9
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel Gloria",
+  "presentacion": "",
+  "descripcion": "Pastel Gloria",
+  "precio": 4000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9OOMPOSPrvY95GNjEZ7NBMRg-qI8NgbQ6Sw&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    10
+   ],
+   [
+    "bebidas-calientes",
+    10
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel Hawaiano",
+  "presentacion": "",
+  "descripcion": "Pastel con jamón y piña",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.santaelena.com.co/wp-content/uploads/2021/03/Pastel-de-hojaldre-hawaiano-1200x1200.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    11
+   ],
+   [
+    "bebidas-calientes",
+    11
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel Megapalito",
+  "presentacion": "16z",
+  "descripcion": "Pastel Megapalito",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://productosmilhojaldres.com.co/wp-content/uploads/2023/04/pastel-hawaiano.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    12
+   ],
+   [
+    "bebidas-calientes",
+    12
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel De Pollo",
+  "presentacion": "",
+  "descripcion": "Pastel relleno de pollo",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://img-global.cpcdn.com/recipes/3a81947224d88fad/400x400cq70/photo.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    13
+   ],
+   [
+    "bebidas-calientes",
+    13
+   ]
+  ]
+ },
+ {
+  "nombre": "Choripicante",
+  "presentacion": "",
+  "descripcion": "Chorizo picante",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlRBbvNAyn1I9xax1TwaDOCarHwcgD9osbbw&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    14
+   ],
+   [
+    "bebidas-calientes",
+    14
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel Napolitano",
+  "presentacion": "16z",
+  "descripcion": "Pastel estilo napolitano",
+  "precio": 5500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://bixiandes.com.co/wp-content/uploads/2024/09/Pastel-hawaiano-.webp",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    15
+   ],
+   [
+    "bebidas-calientes",
+    15
+   ]
+  ]
+ },
+ {
+  "nombre": "Croissant De Almendra",
+  "presentacion": "",
+  "descripcion": "Croissant con almendras",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQIrp0GhDDI6GldqUvyVXN9FDSCPbi3-2ihw&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    16
+   ],
+   [
+    "bebidas-calientes",
+    16
+   ]
+  ]
+ },
+ {
+  "nombre": "Flauta De Chocolate",
+  "presentacion": "",
+  "descripcion": "Flauta rellena de chocolate",
+  "precio": 4000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKmE2iLQzAs8sT-pMrxbat5-uDd9szlw-DQA&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    17
+   ],
+   [
+    "bebidas-calientes",
+    17
+   ]
+  ]
+ },
+ {
+  "nombre": "Brownie",
+  "presentacion": "",
+  "descripcion": "Brownie de chocolate",
+  "precio": 4800,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "/imagenes/productos/brownie.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    18
+   ],
+   [
+    "bebidas-calientes",
+    18
+   ]
+  ]
+ },
+ {
+  "nombre": "Cheesecake",
+  "presentacion": "",
+  "descripcion": "Cheesecake",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.onceuponachef.com/images/2017/12/cheesecake-760x882.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa",
+    19
+   ],
+   [
+    "bebidas-calientes",
+    19
+   ]
+  ]
+ },
+ {
+  "nombre": "Carne Hamburguesa Adicional",
+  "presentacion": "",
+  "descripcion": "Carne adicional para hamburguesa",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://mastropiero.co/web/image/product.template/6709/image",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Hamburguesa",
+  "presentacion": "",
+  "descripcion": "Hamburguesa completa",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSddjpE64jVcMqw9x270i2vfbklSHIt-LzP7w&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Papas Francesa",
+  "presentacion": "",
+  "descripcion": "Papas fritas estilo francés",
+  "precio": 5000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX9_fg1NcMJi2wWySEipvwrmyPNgSPA-7ahA&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Salchipapa",
+  "presentacion": "",
+  "descripcion": "Plato de salchichas y papas fritas",
+  "precio": 6500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.elespectador.com/resizer/B9sJD3EvMDeWcJ1dPjmj5zhw0G0=/arc-anglerfish-arc2-prod-elespectador/public/5XBUUCQAVBBSFA5PLXYCUA7UNA.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Sándwiches",
+  "presentacion": "",
+  "descripcion": "Sándwich de 120 gramos",
+  "precio": 4000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://editorialtelevisa.brightspotcdn.com/a1/91/54ede86c4a7c89ee98f239261143/sandwich-saludable-para-lunch.jpeg",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Sándwiches Grande",
+  "presentacion": "",
+  "descripcion": "Sándwich tamaño grande",
+  "precio": 7000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://assets.elgourmet.com/wp-content/uploads/2023/10/shutterstock_2180078389-1024x683.jpg.webp",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Salchipapa Doble",
+  "presentacion": "",
+  "descripcion": "Salchipapa con doble porción",
+  "precio": 12000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkWD4ZS_UR70Keo1PKmNzCoaTA33r5IErDsg&s",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Ensalada Frutas",
+  "presentacion": "",
+  "descripcion": "Ensalada de frutas frescas",
+  "precio": 5000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "/imagenes/productos/galleta-chip.jpg",
+  "posiciones": [
+   [
+    "comida-de-la-casa-2",
+    7
+   ]
+  ]
+ },
+ {
+  "nombre": "Te Chai Manzana Canela",
+  "presentacion": "9z-",
+  "descripcion": "Té chai con sabor a manzana y canela",
+  "precio": 6500,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "https://www.recetasnestle.com.mx/sites/default/files/srh_recipes/6b1572ca018f8234d036a993735c8b7f.jpg",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Te En Agua",
+  "presentacion": "6z-",
+  "descripcion": "Té preparado en agua",
+  "precio": 3000,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "https://www.lavanguardia.com/uploads/2022/05/31/62961a446665d.jpeg",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Te En Agua",
+  "presentacion": "9z-",
+  "descripcion": "Té preparado en agua, tamaño grande",
+  "precio": 3000,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "https://perfectdailygrind.com/es/wp-content/uploads/sites/2/2019/11/Te-helado.jpg",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Te En Leche",
+  "presentacion": "6z-",
+  "descripcion": "Té preparado con leche",
+  "precio": 3300,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "https://escueladete.com.mx/wp-content/uploads/2022/09/Te-con-leche-Por.jpg",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Te En Leche",
+  "presentacion": "9z-",
+  "descripcion": "Té preparado con leche, tamaño grande",
+  "precio": 3800,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "https://tetique.com/cdn/shop/articles/puedes-agregar-leche-al-te-negro-pexels_1200x630.jpg?v=1654426349",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Tetero",
+  "presentacion": "6z-",
+  "descripcion": "Bebida caliente para niños",
+  "precio": 3500,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "tetero",
+  "presentacion": "9z-",
+  "descripcion": "Bebida caliente para niños, tamaño grande",
+  "precio": 4000,
+  "categoria": "BEBIDAS CALIENTES",
+  "imagen": "https://www.piloncilloyvainilla.com/wp-content/uploads/2023/10/galletas-de-avena-1.jpg",
+  "posiciones": [
+   [
+    "bebidas-calientes",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Sandwich",
+  "presentacion": "",
+  "descripcion": "Sandwich",
+  "precio": 6500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.saborusa.com/cr/wp-content/uploads/sites/14/2019/10/Conoces-una-receta-mas-practica-que-el-sandwich-Foto-destacada.png",
+  "posiciones": [
+   [
+    "populares",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Patel de Pollo",
+  "presentacion": "",
+  "descripcion": "Patel de Pollo",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://exhibirequipos.com/wp-content/uploads/2020/03/pastel-de-pollo-1.jpg",
+  "posiciones": [
+   [
+    "populares",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Amper",
+  "presentacion": "",
+  "descripcion": "Amper",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://www.qualanova.com.co/wp-content/uploads/2024/10/amper-escritorio-1.jpg",
+  "posiciones": [
+   [
+    "populares",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Limonada de Coco",
+  "presentacion": "",
+  "descripcion": "Limonada de Coco",
+  "precio": 6500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://i0.wp.com/sarasellos.com/wp-content/uploads/2024/05/Limonada-de-coco3.jpg?resize=779%2C480&ssl=1",
+  "posiciones": [
+   [
+    "populares",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Donas",
+  "presentacion": "",
+  "descripcion": "Donas",
+  "precio": 3800,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.elespectador.com/resizer/Ej-jRgGVS8fn6wY_dexFV7lHz0s=/arc-anglerfish-arc2-prod-elespectador/public/4QOXURZZLJB4HEKAQGJNAPRRTQ.jpg",
+  "posiciones": [
+   [
+    "populares",
+    4
+   ]
+  ]
+ },
+ {
+  "nombre": "Monster",
+  "presentacion": "",
+  "descripcion": "Monster",
+  "precio": 9500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://foodcom.pl/wp-content/uploads/2023/08/Monster_Energy_green.jpg",
+  "posiciones": [
+   [
+    "populares",
+    5
+   ]
+  ]
+ },
+ {
+  "nombre": "Hamburguesa",
+  "presentacion": "",
+  "descripcion": "Hamburguesa",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.portafolio.co/files/article_new_multimedia/uploads/2022/04/12/6255e2e41db6c.jpeg",
+  "posiciones": [
+   [
+    "populares",
+    6
+   ]
+  ]
+ },
+ {
+  "nombre": "Empanada de Pollo",
+  "presentacion": "",
+  "descripcion": "Empanada de Pollo",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.thespruceeats.com/thmb/F388EHg2t-Z3pIZC7NJDURoH49s=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/chicken-empanadas-de-pollo-3029662-hero-01-19f2121f025b4b26949d3454654eade8.jpg",
+  "posiciones": [
+   [
+    "temporada",
+    0
+   ]
+  ]
+ },
+ {
+  "nombre": "Pastel de Carne",
+  "presentacion": "",
+  "descripcion": "Pastel de Carne",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.pasteleite.com/wp-content/uploads/2020/04/pastel-de-carne-triangular.jpg",
+  "posiciones": [
+   [
+    "temporada",
+    1
+   ]
+  ]
+ },
+ {
+  "nombre": "Empanada Criolla",
+  "presentacion": "",
+  "descripcion": "Empanada Criolla",
+  "precio": 3500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.cocinadelirante.com/800x600/filters:format(webp):quality(75)/sites/default/files/images/2022/06/empanadas-criollas.jpg",
+  "posiciones": [
+   [
+    "temporada",
+    2
+   ]
+  ]
+ },
+ {
+  "nombre": "Sandwich",
+  "presentacion": "",
+  "descripcion": "Sandwich",
+  "precio": 4000,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://www.saborusa.com/cr/wp-content/uploads/sites/14/2019/10/Conoces-una-receta-mas-practica-que-el-sandwich-Foto-destacada.png",
+  "posiciones": [
+   [
+    "temporada",
+    3
+   ]
+  ]
+ },
+ {
+  "nombre": "Yogurt Tarrito 250ml",
+  "presentacion": "",
+  "descripcion": "Yogurt en tarrito de 250 ml",
+  "precio": 3500,
+  "categoria": "BEBIDAS FRIAS",
+  "imagen": "https://via.placeholder.com/300",
+  "posiciones": []
+ },
+ {
+  "nombre": "Chicharrones",
+  "presentacion": "",
+  "descripcion": "Chicharrones crujientes",
+  "precio": 4500,
+  "categoria": "COMIDA DE LA CASA",
+  "imagen": "https://via.placeholder.com/300",
+  "posiciones": []
+ },
+ {
+  "nombre": "Todorico Criollo",
+  "presentacion": "",
+  "descripcion": "Paquete de snacks Todorico Criollo",
+  "precio": 3500,
+  "categoria": "PAQUETES",
+  "imagen": "https://via.placeholder.com/300",
+  "posiciones": []
+ },
+ {
+  "nombre": "Galleta Miniglasita",
+  "presentacion": "",
+  "descripcion": "Galleta Miniglasita",
+  "precio": 3200,
+  "categoria": "PAQUETES",
+  "imagen": "https://via.placeholder.com/300",
+  "posiciones": []
+ },
+ {
+  "nombre": "Ponqué Gala",
+  "presentacion": "",
+  "descripcion": "Ponqué Gala",
+  "precio": 2500,
+  "categoria": "PAQUETES",
+  "imagen": "https://via.placeholder.com/300",
+  "posiciones": []
+ },
+ {
+  "nombre": "Halls Barra",
+  "presentacion": "",
+  "descripcion": "Halls en barra",
+  "precio": 2500,
+  "categoria": "PAQUETES",
+  "imagen": "https://via.placeholder.com/300",
+  "posiciones": []
+ }
+]

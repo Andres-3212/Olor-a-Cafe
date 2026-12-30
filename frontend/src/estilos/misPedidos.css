@@ -1,0 +1,51 @@
+/* Historial de pedidos del cliente. */
+.mis-pedidos { max-width: 800px; margin: 0 auto; padding: 130px 16px 40px; }
+.mis-pedidos h1 { margin: 0 0 20px; color: #5B3725; font-size: 32px; text-align: left; }
+.mis-pedidos h2 { margin: 0; color: #5B3725; font-size: 20px; text-align: left; }
+.mis-pedidos ul { margin: 0; padding: 0; list-style: none; }
+.mis-pedidos .pedido-anterior {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 20px;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 20px 24px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(91, 55, 37, 0.15);
+}
+.mis-pedidos .pedido-anterior p { margin: 4px 0; }
+.mis-pedidos .datos li { margin: 4px 0; }
+.mis-pedidos .nota { color: #6b5548; font-size: 15px; }
+.mis-pedidos .total { font-weight: bold; }
+.mis-pedidos .agotado {
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: #fbe3e1;
+    color: #a3130d;
+    font-size: 13px;
+    white-space: nowrap;
+}
+.mis-pedidos .mensaje { grid-column: 1 / -1; font-weight: bold; }
+.mis-pedidos :is(.mensaje, .listo) { color: #17702d; }
+.mis-pedidos :is(.error, .cancelado) { color: #a3130d; }
+.mis-pedidos .pendiente { color: #7a5200; }
+.mis-pedidos .pedido-anterior button {
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: #7a0c08;
+    color: #fff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.mis-pedidos .pedido-anterior button:hover { background: #5a0906; }
+.mis-pedidos .pedido-anterior button:disabled { opacity: 0.5; cursor: default; }
+.mis-pedidos .pedido-anterior .ver-carrito { grid-column: 1 / -1; justify-self: start; }
+.mis-pedidos button:focus-visible { outline: 3px solid #d8a200; outline-offset: 2px; }
+
+@media (max-width: 600px) {
+    .mis-pedidos .pedido-anterior { grid-template-columns: minmax(0, 1fr); }
+}

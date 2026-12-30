@@ -1,0 +1,69 @@
+/* Contenedor de la paginación centrado en la página */
+.pagination-container {
+    display: flex; /* Usamos flexbox para centrar */
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    height: 100vh; /* Altura completa de la ventana */
+    margin: 0;
+    width: 100%; /* Asegura que el contenedor ocupe el 100% del ancho */
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  /* Centrado de la barra de paginación dentro del contenedor */
+  .pagination-nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .pagination-list {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0.2rem;
+    overflow: hidden;
+  }
+  
+  .pagination-link {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    background-color: #ffffff;
+    color: #4a5568;
+    text-decoration: none;
+    border: 1px solid #e2e8f0;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  
+  .pagination-link:hover {
+    background-color: #edf2f7;
+    color: #2d3748;
+  }
+  
+  .pagination-current {
+    background-color: #7a0c08;
+    color: #ffffff;
+    border-color: #7a0c08;
+  }
+  
+  .pagination-current:hover {
+    background-color: #7a0c08;
+    color: #ffffff;
+  }
+  
+  .pagination-previous {
+    border-top-left-radius: 0.2rem;
+    border-bottom-left-radius: 0.2rem;
+  }
+  
+  .pagination-next {
+    border-top-right-radius: 0.2rem;
+    border-bottom-right-radius: 0.2rem;
+  }
+  

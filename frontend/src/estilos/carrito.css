@@ -1,0 +1,54 @@
+/* Estilos básicos */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+header a {
+    cursor: pointer;
+}
+
+/* Estilos del carrito */
+.cart-menu {
+    border-radius: 10%;
+    position: absolute; /* Posición absoluta para superposición */
+    top: 100px;
+    right: 20px;
+    width: 300px;
+    background-color: rgb(207, 207, 207);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    display: none; /* Escondido por defecto */
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform: scaleY(0); /* Escala en el eje Y para crear efecto de despliegue */
+    transform-origin: top;
+    opacity: 0;
+    z-index: 1000; /* Asegura que esté sobre otros elementos */
+}
+
+.cart-menu.show {
+    display: block;
+    transform: scaleY(1); /* Despliega el menú */
+    opacity: 1;
+}
+
+.cart-menu h2 {
+    margin-top: 0;
+}
+
+.cart-menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.cart-menu li {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}

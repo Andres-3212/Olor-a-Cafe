@@ -1,0 +1,40 @@
+/* Ajustes para tabletas y celulares de las páginas con el encabezado del sitio.
+   Va de última en cada página. No cambia nada por encima de 992px. */
+@media (max-width: 992px) {
+    /* El encabezado es fijo: sin este espacio tapa el título de la página. */
+    main.container { padding-top: 80px; }
+
+    /* Con el relleno incluido, no se sale de la pantalla. */
+    header { box-sizing: border-box; }
+    header nav.container { box-sizing: border-box; width: 100%; padding: 10px; }
+    header nav > a { flex: 0 1 auto; min-width: 0; }
+    header .logo { display: block; width: 100%; max-width: 200px; }
+    header .icons { flex-shrink: 0; }
+    header .nav-links { gap: 14px; margin: 20px 16px; }
+    header .search-container { min-width: 0; margin: 20px 16px 20px 0; }
+    header .search-bar input { min-width: 0; }
+
+    .cart-menu {
+        right: 10px;
+        box-sizing: border-box;
+        width: min(340px, calc(100vw - 20px));
+        border-radius: 16px;
+    }
+
+    .mySwiper.container { box-sizing: border-box; margin-top: 0; padding: 30px 20px 0; }
+    .products { padding-top: 30px; }
+    .products h2 { margin: 1rem 20px 2rem; }
+}
+
+@media (max-width: 768px) {
+    /* Aquí la barra de búsqueda ya está oculta: que tampoco ocupe espacio. */
+    header .search-container { display: none; }
+    header nav.container { padding: 4px 10px; }
+    header .logo { max-width: 160px; }
+    main.container { padding-top: 50px; }
+    .cta-buttons .btn { justify-content: center; }
+}
+
+@media (max-width: 380px) {
+    .swiper-txt .radio { gap: 4px; }
+}

@@ -1,0 +1,137 @@
+/* Pasarela de pago simulada, con los colores del sitio. */
+.pasarela {
+    --cafe: #5B3725;
+    --rojo: #7a0c08;
+    --borde: #d9c3b4;
+    box-sizing: border-box;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 16px;
+    line-height: 1.5;
+}
+.pasarela *, .pasarela *::before { box-sizing: border-box; }
+.pasarela h1 { margin: 0 0 12px; color: var(--cafe); font-size: 32px; text-align: left; }
+.pasarela h2 { margin: 0 0 12px; color: var(--cafe); font-size: 20px; text-align: left; }
+.pasarela p { margin: 0 0 12px; }
+
+.pasarela .aviso-simulacion {
+    margin-bottom: 20px;
+    padding: 10px 14px;
+    border: 1px solid #d8a200;
+    border-radius: 8px;
+    background: #fff4cf;
+}
+
+.pasarela .columnas-pago {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 20px;
+    align-items: start;
+}
+.pasarela section {
+    min-width: 0;
+    padding: 24px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(91, 55, 37, 0.15);
+}
+
+.pasarela .resumen ul { margin: 0; padding: 0; list-style: none; }
+.pasarela .resumen li, .pasarela .total {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--borde);
+    overflow-wrap: anywhere;
+}
+.pasarela :is(.resumen li, .total) span:last-child { white-space: nowrap; }
+.pasarela .total { border: 0; font-size: 20px; font-weight: bold; }
+
+.pasarela .metodos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0 0 20px;
+    padding: 0;
+    border: 0;
+}
+.pasarela legend { margin-bottom: 10px; padding: 0; color: var(--cafe); font-size: 20px; font-weight: bold; }
+.pasarela .metodos label {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 14px 4px;
+    border: 2px solid var(--borde);
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.pasarela .metodos input { position: absolute; opacity: 0; }
+.pasarela .metodos i { color: var(--cafe); font-size: 22px; }
+.pasarela .metodos label:has(:checked) { border-color: var(--rojo); background: #fbf1ea; font-weight: bold; }
+.pasarela .metodos label:has(:focus-visible) { outline: 3px solid #d8a200; outline-offset: 2px; }
+
+.pasarela .tarjetas-prueba { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.pasarela .tarjetas-prueba button { flex: 1 1 160px; margin: 0; padding: 8px; font-size: 14px; }
+.pasarela .campos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 16px; }
+.pasarela .campo { font-size: 14px; font-weight: bold; }
+.pasarela .campo-numero, .pasarela .campo-nombre { grid-column: 1 / -1; }
+.pasarela .campo input {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding: 11px 12px;
+    border: 1px solid #a58a7a;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.pasarela .principal, .pasarela .secundario {
+    display: block;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 12px;
+    border: 2px solid var(--rojo);
+    border-radius: 8px;
+    font: inherit;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+.pasarela .principal { background: var(--rojo); color: #fff; }
+.pasarela .principal:hover { background: #5a0906; }
+.pasarela .principal:disabled { opacity: 0.6; cursor: default; }
+.pasarela .secundario { border-color: var(--borde); background: #fff; color: var(--cafe); }
+.pasarela .secundario:hover { background: #fbf1ea; }
+.pasarela .enlace {
+    padding: 4px 0;
+    border: 0;
+    background: none;
+    color: var(--rojo);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.pasarela :is(button, a, .campo input):focus-visible { outline: 3px solid #d8a200; outline-offset: 2px; }
+
+.pasarela .autorizacion { margin-bottom: 16px; padding: 18px; border: 1px solid var(--borde); border-radius: 8px; }
+.pasarela .monto { font-size: 28px; font-weight: bold; }
+.pasarela .nota { color: #6b5548; font-size: 14px; }
+.pasarela .error { color: #a3130d; font-weight: bold; }
+
+.pasarela .resultado, .pasarela .resultado h2 { text-align: center; }
+.pasarela .resultado > i { margin-bottom: 12px; color: var(--cafe); font-size: 52px; }
+.pasarela .resultado > .aprobado { color: #1f8f3b; }
+.pasarela .resultado > .rechazado { color: #a3130d; }
+
+@media (max-width: 700px) {
+    .pasarela .columnas-pago { grid-template-columns: minmax(0, 1fr); }
+    .pasarela section { padding: 18px; }
+}

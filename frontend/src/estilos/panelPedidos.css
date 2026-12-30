@@ -1,0 +1,54 @@
+/* Pedidos de todos los clientes, en /admin/pedidos y /dueno/pedidos. */
+.panel-pedidos .nota {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.panel-pedidos table {
+    margin-top: 16px;
+}
+
+.panel-pedidos :is(th, td) {
+    vertical-align: top;
+}
+
+.panel-pedidos :is(.corto, .numero) {
+    white-space: nowrap;
+}
+
+.panel-pedidos .numero {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.panel-pedidos td:nth-child(3) {
+    min-width: 120px;
+    overflow-wrap: anywhere;
+}
+
+.panel-pedidos ul {
+    min-width: 180px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.panel-pedidos h2 {
+    margin: 28px 0 0;
+    font-size: 20px;
+}
+
+.panel-pedidos .acciones {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.panel-pedidos .punto {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+}

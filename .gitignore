@@ -1,0 +1,37 @@
+# Claves y configuración local
+.env*
+!.env.ejemplo
+.vercel/
+*.pem
+*.key
+
+# Bases de datos y copias, con datos de clientes
+*.db
+*.db-*
+*.sqlite*
+*.sql
+*.dump
+*.bak
+
+# Se generan al instalar, compilar o probar
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.log
+
+# Propios de cada equipo
+CLAUDE.local.md
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Informes de seguridad: describen fallos
+security-audit*/
+FINAL-REPORT.md
+
+# QR del sitio original: no se usa y no se sabe a dónde lleva
+frontend/public/imagenes/qr.jpg
